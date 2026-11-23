@@ -78,18 +78,19 @@ Không có — nhóm không nhận được mục sửa đổi bắt buộc nào
 | A-11 | Chưa xác minh đầy đủ | Chưa có bằng chứng review README cuối cùng | Xác nhận cảnh báo sử dụng và hướng dẫn cài đặt/chạy/test. |
 
 ### 2.3. Sẵn sàng nộp bài — theo Mục 6 đề thi
+
 | Deliverable | Có / Chưa / Trạng thái | Đường dẫn / bằng chứng |
-|---|---|---|
-| README.md — cài đặt / chạy / test | Có | Track_A_Development/ README.md |
-| REQUIREMENTS.md | Có | Track_A_Development/docs/ REQUIREMENTS.md |
-| DECISIONS.md / ADR | Có | Track_A_Development/docs/ DECISIONS.md |
-| Test tự động + CI xanh | Có | tests/, .github/workflows/test.yml; kết quả local: 84 passed trong 0.48 giây. |
-| TEST_REPORT.md | Có | Track_A_Development/docs/ TEST_REPORT.md |
-| SECURITY_PRIVACY_CHECKLIST.md | Có | Track_A_Development/docs/SECURITY_PRIVACY_CHECKLIST.md |
-| AI_USE.md | Có | Track_A_Development/docs/ AI_USE.md |
-| CONTRIBUTIONS.md | Có | Track_A_Development/docs/ CONTRIBUTIONS.md |
-| Slide / demo script không quá 7 phút | Có | Track_A_Development/docs/ SLIDE_DEMOSCRIPT.md |
-| Draft PR vào ktpmud-project, check validate xanh | Có | https://github.com/fossbk-spec/ktpmud-project/pull/33 |
+| :--- | :--- | :--- |
+| README.md — cài đặt / chạy / test | Có | [README.md](https://github.com/DangDuyarch/ktpmud-bkt-ruleengine-starter/blob/Track_A_Development/README.md) |
+| REQUIREMENTS.md | Có | [REQUIREMENTS.md](https://github.com/DangDuyarch/ktpmud-bkt-ruleengine-starter/blob/Track_A_Development/docs/REQUIREMENTS.md) |
+| DECISIONS.md / ADR | Có | [DECISIONS.md](https://github.com/DangDuyarch/ktpmud-bkt-ruleengine-starter/blob/Track_A_Development/docs/DECISIONS.md) |
+| Test tự động + CI xanh | Có | [tests/](https://github.com/DangDuyarch/ktpmud-bkt-ruleengine-starter/tree/Track_A_Development/tests), [.github/workflows](https://github.com/DangDuyarch/ktpmud-bkt-ruleengine-starter/tree/Track_A_Development/.github/workflows);   kết quả local: 84 passed trong 0.48 giây. |
+| TEST_REPORT.md | Có | [TEST_REPORT.md](https://github.com/DangDuyarch/ktpmud-bkt-ruleengine-starter/blob/Track_A_Development/docs/TEST_REPORT.md) |
+| SECURITY_PRIVACY_CHECKLIST.md | Có | [SECURITY_PRIVACY_CHECKLIST.md](https://github.com/DangDuyarch/ktpmud-bkt-ruleengine-starter/blob/Track_A_Development/docs/SECURITY_PRIVACY_CHECKLIST.md) |
+| AI_USE.md | Có | [AI_USE.md](https://github.com/DangDuyarch/ktpmud-bkt-ruleengine-starter/blob/Track_A_Development/docs/AI_USE.md) |
+| CONTRIBUTIONS.md | Có | [CONTRIBUTIONS.md](https://github.com/DangDuyarch/ktpmud-bkt-ruleengine-starter/blob/Track_A_Development/docs/CONTRIBUTIONS.md) |
+| Slide / demo script không quá 7 phút | Có | [SLIDE_DEMOSCRIPT.md](https://github.com/DangDuyarch/ktpmud-bkt-ruleengine-starter/blob/Track_A_Development/docs/SLIDE_DEMOSCRIPT.md) |
+| Draft PR vào ktpmud-project, check validate xanh | Có | [fossbk-spec/ktpmud-project#33](https://github.com/fossbk-spec/ktpmud-project/pull/33) |
 
 ### 2.4. Việc còn lại đến Freeze — 23:59 ngày 19/11/2026
 | Việc | Vai trò phụ trách | Hạn |
